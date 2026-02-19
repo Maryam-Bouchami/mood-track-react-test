@@ -1,0 +1,10 @@
+[
+  { "name": "Happy", "color": "rgb(255, 215, 0)", "score": 5 },
+  { "name": "Excited", "color": "rgb(255, 140, 0)", "score": 4 },
+  { "name": "Calm", "color": "rgb(173, 216, 230)", "score": 3 },
+  { "name": "Sad", "color": "rgb(70, 130, 180)", "score": 1 },
+  { "name": "Angry", "color": "rgb(220, 20, 60)", "score": 1 },
+  { "name": "Stressed", "color": "rgb(255, 99, 71)", "score": 1 },
+  { "name": "Tired", "color": "rgb(128, 128, 128)", "score": 1 },
+  { "name": "Grateful", "color": "rgb(255, 182, 193)", "score": 5 }
+]
